@@ -10,3 +10,14 @@ spring:
 
 server:
   port: 8090
+
+security:
+  jwt:
+    secret: ${JWT_SECRET:change-this-secret-change-this-secret-32-bytes-min}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
